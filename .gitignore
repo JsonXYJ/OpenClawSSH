@@ -1,0 +1,10 @@
+# Config - copy from example and customize
+config.bat
+config.sh
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
